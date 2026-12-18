@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zhuge-pickle.github.io/reports/sitemap.xml
